@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Padlock shackle -->
+    <path
+        android:pathData="M41,49V39C41,31.82 46.82,26 54,26C61.18,26 67,31.82 67,39V49"
+        android:strokeWidth="6"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- Lock body shaped like a subtle handheld / rounded pad -->
+    <path
+        android:fillColor="#1E293B"
+        android:strokeWidth="3.5"
+        android:strokeColor="#38BDF8"
+        android:pathData="M30,49h48a8,8 0,0 1,8 8v17a10,10 0,0 1,-10 10H32a10,10 0,0 1,-10 -10V57a8,8 0,0 1,8 -8z" />
+    <!-- D-pad on left -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M38,59h4v14h-4zM33,64h14v4h-14z" />
+    <!-- Face buttons on right -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M67,70m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M73,65m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M61,65m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M67,60m-2.8,0a2.8,2.8 0,1 1,5.6 0a2.8,2.8 0,1 1,-5.6 0" />
+</vector>

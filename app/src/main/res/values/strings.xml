@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gamepad Lock</string>
+    <string name="accessibility_service_label">GamepadLock PIN Bridge</string>
+    <string name="accessibility_service_description">Listens for gamepad input only while GamepadLock is visible on the lock screen, covers secondary displays while locked, and enters your encrypted Android PIN on the system keypad after your combo matches. All data stays offline on this device.</string>
+</resources>
